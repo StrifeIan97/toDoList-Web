@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Gerenciador de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Gerenciador de Tarefas Ian ✅</h1>
+
+  <div class="search-container">
+    <input type="text" id="busca" placeholder="🔍 Buscar tarefas...">
+  </div>
+
+  <form id="formTarefa">
+    <input type="text" id="titulo" placeholder="Título da tarefa" required>
+    <textarea id="descricao" placeholder="Descrição (opcional)"></textarea>
+    <button type="submit">Adicionar Tarefa</button>
+  </form>
+
+  <div class="container">
+    <div class="lista">
+      <h2>Pendentes</h2>
+      <div id="pendentes"></div>
+    </div>
+    <div class="lista">
+      <h2>Concluídas</h2>
+      <div id="concluidas"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
